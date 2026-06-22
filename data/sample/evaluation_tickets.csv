@@ -1,0 +1,11 @@
+ticket_id,ticket_text,expected_category,expected_priority,expected_route_to,expected_sentiment
+1,My order hasn't arrived and nobody is responding.,Shipping,High,Logistics Support,Frustrated
+2,I was charged twice for my monthly subscription.,Billing,High,Billing Support,Frustrated
+3,I cannot log in to my account because the password reset link is not working.,Account Access,Medium,Account Support,Confused
+4,The app keeps crashing every time I open it.,Technical Issue,High,Technical Support,Frustrated
+5,I received a damaged product and want to return it.,Returns and Exchanges,Medium,Returns Team,Frustrated
+6,This is fraud and I want to speak to a manager immediately.,Complaint,Urgent,Escalations Team,Angry
+7,Mi pedido no ha llegado y nadie responde.,Shipping,High,Logistics Support,Frustrated
+8,Ma commande n'est pas arrivée et personne ne répond.,Shipping,High,Logistics Support,Frustrated
+9,Meine Bestellung ist nicht angekommen und niemand antwortet.,Shipping,High,Logistics Support,Frustrated
+10,Mera order abhi tak nahi aaya aur koi reply nahi kar raha.,Shipping,High,Logistics Support,Frustrated

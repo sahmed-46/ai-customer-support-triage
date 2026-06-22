@@ -1,0 +1,10 @@
+streamlit
+openai
+langchain
+langchain-openai
+python-dotenv
+pydantic
+pandas
+langdetect
+pytest
+matplotlib
